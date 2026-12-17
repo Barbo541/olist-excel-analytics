@@ -2,6 +2,10 @@
 
 Projeto de análise descritiva e diagnóstica em **Excel + Power Query**, com dados públicos históricos da Olist.
 
+
+## Dashboard executivo
+
+![Dashboard executivo Olist](assets/dashboard_excel.png)
 ## Pergunta de negócio
 
 Quais problemas comerciais, operacionais e de experiência do cliente merecem prioridade de investigação?
@@ -82,8 +86,8 @@ e os 25 controles analíticos e de integridade corresponderam aos valores espera
 
 ## Fonte dos dados
 
-Brazilian E-Commerce Public Dataset by Olist, publicado no Kaggle.
-Licença dos dados: CC BY-NC-SA 4.0.
+[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), publicado no Kaggle.
+Licença dos dados: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Os dados foram tratados, agregados e transformados para fins de análise. Os materiais derivados sujeitos a essa licença seguem suas condições.
 
 Projeto independente de análise educacional e demonstrativa.
 Os CSVs originais não são distribuídos neste repositório.
