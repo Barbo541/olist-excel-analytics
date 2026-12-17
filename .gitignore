@@ -1,0 +1,39 @@
+# Dados brutos
+/data/raw/*
+!/data/raw/.gitkeep
+
+# Arquivos históricos
+/backup/
+/automacao/
+VALIDACAO_FINAL.txt
+LEIA-ME-PRIMEIRO.txt
+
+# Arquivos temporários
+~$*
+*.tmp
+*.bak
+*.log
+*.zip
+
+# Scripts antigos
+*.cmd
+*.bat
+*.ps1
+
+# Configurações locais
+/.vscode/
+/.idea/
+
+# Credenciais e certificados
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Sistema operacional
+Thumbs.db
+.DS_Store

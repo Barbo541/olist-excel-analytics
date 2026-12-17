@@ -1,0 +1,52 @@
+{
+    "project":  "olist_excel_analytics",
+    "scope":  "Excel + Power Query",
+    "power_query_files":  30,
+    "missing_power_query_dependencies":  {
+
+                                         },
+    "workbook_sha256":  "95b1843b19e09b9e1100020d69490bfffe3b083f79c6eb039f0b3f9a151da739",
+    "raw_files":  {
+                      "olist_orders_dataset.csv":  "0f2283fe7aa4e3337e204f4cb976e6f9f6f75cdad52ad35a5fd382d1a78d4a12",
+                      "olist_order_items_dataset.csv":  "89b077279d59f93e60fabacf599e2222d9d95a3885f0c89c70d7c4381460db84",
+                      "olist_customers_dataset.csv":  "c35df38fc2e81bb648484d14e6681322a256c1b208bce86e1110a22ffb3c39ca",
+                      "olist_products_dataset.csv":  "26813b247f1bf7be7b27318f2f63ea9db701e174511d5e81b4ff9a37e7378011",
+                      "olist_sellers_dataset.csv":  "eb35a85bd237fd7afdba2361b6d9380beda55de45eb23850f1e4be25462acc06",
+                      "olist_order_payments_dataset.csv":  "37d5f1de578deb9b23f4517840d3e8bde142bfbaa2ee116322b2c0773becc3b9",
+                      "olist_order_reviews_dataset.csv":  "540e4b5afcd4ee58bcfdff44d14094d514fef14504b9ebf6750d350361936b58"
+                  },
+    "validated_controls":  25,
+    "validation_date":  "2026-12-17",
+    "query_sha256":  {
+                         "00_pPastaDados.m":  "14296e6d3ef3e7454f2c1efec13864d3f69b0d2c0bc39f4fda5cd94bd0746b15",
+                         "01_stg_orders.m":  "bc408b6b2f99a297262c60b5c76df87b8f7120c562920b59b2e2bce32adeac77",
+                         "02_stg_order_items.m":  "3b12b4d2f86d9fc3e62344b8ff6e687165fb28c8949ff2e5e7846908fd038932",
+                         "03_stg_customers.m":  "ec53abd3301594de6bd5b02e234c996a4066cb0a86bbde8f78407ad8ff37d8ce",
+                         "04_stg_products.m":  "a4bc13d181fbc157323791c27643f6b1c66f2d5e547171e8c3fa042b03f25e27",
+                         "05_stg_sellers.m":  "1be70a0720a21a83e94f12eb78272e38dbbf522b77e2def02492ee9f9639867e",
+                         "06_stg_payments.m":  "51dfa48ea4d9022d456f292f8fc9c9bc6efdb48c362c9fce502ac6633474c696",
+                         "07_stg_reviews.m":  "913e384713e72ce0efea10fcd6ce1f5000f22a53bd4fadc7299f1c41bcb91177",
+                         "08_dim_categoria_nome.m":  "8a5e32231ae266d282f64d4b88a82c89f7f3198dd1a54d22f82b33191dc4e342",
+                         "10_fact_orders.m":  "0e7ae07a65f60da62ddef19270f650497869218415de41961155af594a8abc8d",
+                         "11_dim_reviews_order.m":  "1afe31a744949c1f00d8b0160256401be36343ab2c8096b63c0d8f3d35f36cb6",
+                         "12_agg_items_order.m":  "2ca44d05f52367ff211817ea09b3ba4f34cbadff5fdfa5712e43cf91d275c49b",
+                         "13_agg_payments_order.m":  "d7005b8f79dc6e2c740923391af448561dd342c256331e57a6402bbf7ef80557",
+                         "14_anl_orders.m":  "0c5e4ba7d9e40c5599ad0cceea5bf35f4d185db8a290f9bb32fca9f6d347d428",
+                         "15_anl_items_enriched.m":  "66a59f39375d77e59d1ec928e2e7898a63685a4fedfbf3073e3d6785f67dccaa",
+                         "16_anl_order_category.m":  "f86f2fb9788178a06a7a14dcfd925eda0030d51a9b1f83081fd0446c31c9cf68",
+                         "20_resumo_controles.m":  "bc53d761952e2328c1ea7bf9b951ea8ad82b69bf21f7d59b52bf698e52983a9d",
+                         "21_resumo_mensal.m":  "3786030ee7a1059b2234df46378a1a280328604e84f554287ae8f03ece020ed9",
+                         "22_resumo_status.m":  "d446066e85131c98a021c76170100dda52b41a946f92c045358b661b2de34729",
+                         "23_resumo_qualidade.m":  "b650483d0e5fec7a54b68f06563e4031292ed3f38639d7c50c397b9c38c3b79c",
+                         "24_resumo_categorias.m":  "261496b632d12c831cea2f31cbebf4cbe6cc3ace1c7a0c754b64cda47ff6c1ac",
+                         "25_resumo_vendedores.m":  "d8e60b80959cdc82f1812f33c96032be4295904b8ab9fd9f27d5c42110d7bd6a",
+                         "26_resumo_regioes.m":  "0f84c35f8c6f585cbb9af8656bf5e7ca68f523a784f8e9c87652da631ae8d78d",
+                         "27_resumo_pagamentos.m":  "65300286ae35af5974612c56f02200e3f0d6e08a573ea0f29ed817a7a454c38d",
+                         "28_resumo_conciliacao.m":  "f4a914c36276d5bf19860a4817c4dde6c0bad5cb0b2023ff0b50e4c936f1cf23",
+                         "29_resumo_satisfacao.m":  "fd4df40827bc7d97fe78798e295d4770d7639b6b95e839d32052d320cc73e5da",
+                         "30_base_exploracao.m":  "a035e92c82314a595927357aad722e537e0b6122ec1a7a218db2c9dd468b1e1b",
+                         "31_investigacao.m":  "c9e745e390d3f9dc5b09457fcbd778c4103926c62fcced7b842f85004298b891",
+                         "32_top_categorias_baixa.m":  "52965e1e509ad9a0360ab7a85e2a1094575a24e50e04499a526dec5e97f91380",
+                         "33_top_sellers_valor.m":  "aaf2ab8546ccaae59b2b97dd02474dbb82f2ae425f80eab9cfd1b69d0155a77b"
+                     }
+}
