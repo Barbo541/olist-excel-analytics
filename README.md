@@ -91,3 +91,27 @@ Licença dos dados: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc
 
 Projeto independente de análise educacional e demonstrativa.
 Os CSVs originais não são distribuídos neste repositório.
+
+## Autoria e propriedade intelectual
+
+Copyright (c) 2026 Marcos Barbosa.
+
+Projeto independente desenvolvido para fins educacionais,
+demonstrativos e de portfólio profissional.
+
+A implementação analítica original, as consultas Power Query,
+a documentação e a estrutura desenvolvidas pelo autor não são
+oferecidas sob uma licença de código aberto.
+
+Os direitos sobre as contribuições originais são reservados,
+respeitadas as permissões legais aplicáveis e os termos do GitHub.
+
+Os dados originais pertencem aos respectivos titulares e foram
+obtidos do Brazilian E-Commerce Public Dataset by Olist.
+
+Os materiais derivados sujeitos à licença dos dados são
+disponibilizados sob CC BY-NC-SA 4.0:
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Este projeto não possui vínculo oficial com a Olist ou a Microsoft.
